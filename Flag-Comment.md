@@ -1,7 +1,9 @@
 A **flag comment** is used to point the major divisions within your code. For example say you have a GUI app on just one file. Then your MVC model will be divided to:
 
-```TypeScript
+##### NOTE
+Remember that the flag comment is the biggest scope comment. It means it's larger than the `class` comment. Only use flag comment when some files are merged into one file. For when you have different classes or namespaces or parts of theme grouped together in one file.
 
+```TypeScript
 //
 // ────────────────────────────────────────────────── I ──────────
 //  :::::: M O D E L : :  :   :    :     :        :          :
@@ -95,5 +97,4 @@ A **flag comment** is used to point the major divisions within your code. For ex
 // ──────────────────────────────────────────────────────────────────────
 ```
 
-### NOTE
-Remember that the flag comment is the biggest scope comment. It means it's larger than the `class` comment. Only use flag comment when some files are merged into one file. For when you have different classes or namespaces or parts of theme grouped together in one file.
+
