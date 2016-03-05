@@ -8,3 +8,5 @@
 - [Flag Comment](https://github.com/karyfoundation/comment/wiki/Flag-Comment)
 - [Section & Line Comments](https://github.com/karyfoundation/comment/wiki/Section-&--Line-Comments)
 - [SubSection and SubLine Comments](https://github.com/karyfoundation/comment/wiki/SubSection-and-SubLine-Comments)
+- [InSection Comment](https://github.com/karyfoundation/comment/wiki/InSection-Comment)
+- [Separator Comment](https://github.com/karyfoundation/comment/wiki/Separator-Comment)
