@@ -94,3 +94,6 @@ A **flag comment** is used to point the major divisions within your code. For ex
 
 // ──────────────────────────────────────────────────────────────────────
 ```
+
+### NOTE
+Remember that the flag comment is the biggest scope comment. It means it's larger than the `class` comment. Only use flag comment when some files are merged into one file. For when you have different classes or namespaces or parts of theme grouped together in one file.
