@@ -1,1 +1,1 @@
-![](http://kary.us/GitHubWideImages/comment/screen.png)
+The **Kary Foundation's Standard Comment System** is a programming comment method designed to increase the code readability as well as software quality.
