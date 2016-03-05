@@ -1,4 +1,6 @@
-![icon_32x32 2x](https://cloud.githubusercontent.com/assets/2157285/13235210/f59c2db2-d9d1-11e5-8d10-9540b1a175f2.png)
+<center>
+<img src="https://cloud.githubusercontent.com/assets/2157285/13235210/f59c2db2-d9d1-11e5-8d10-9540b1a175f2.png">
+</center>
 #### Comment IV
 - [Download](https://github.com/karyfoundation/comment/releases)
 - [Run Online](https://www.karyfoundation.org/comment/)
