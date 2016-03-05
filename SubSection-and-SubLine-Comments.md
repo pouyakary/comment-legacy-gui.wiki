@@ -2,7 +2,7 @@ They are just like the [Section & Line Comments](https://github.com/karyfoundati
 
 ```TypeScript
 //
-// ─── A SECTION ──────────────────────────────────────────────────────────────────
+// ─── A SECTION ────────────────────────────────────────────────────────
 //
 
     function AFunctionInHere ( ): void {
@@ -23,5 +23,5 @@ They are just like the [Section & Line Comments](https://github.com/karyfoundati
 
     }
 
-// ────────────────────────────────────────────────────────────────────────────────
+// ──────────────────────────────────────────────────────────────────────
 ```
