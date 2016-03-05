@@ -7,5 +7,5 @@ The **KFCS** is designed with a hierarchy of comments to indicate an object-orie
 As the comments within the system are not easy to write by hand. You'll be needing a KFCS comment generator. For now [Comment IV](https://github.com/karyfoundation/comment) provided by the foundation is the best choice. other software such as [Comment 3](https://github.com/pmkary/comment) are also available. To use Comment IV you can run it on your browser [from the Kary Foundation's website](https://www.karyfoundation.org/comment) or you can download [an offline version](https://github.com/karyfoundation/comment/releases) for your desktop workstation.
 
 ### Adopting process
-To adopt the comment and coding system you may read the articles within this wiki. Or take a loot at a few KFCS source codes:
+To adopt the comment and coding system you may read the articles within this wiki. Or take a loot at [a few KFCS source codes](https://github.com/karyfoundation/comment/wiki/Sample-Codes-Using-KFCS).
 
