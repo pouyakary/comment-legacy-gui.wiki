@@ -2,14 +2,14 @@
 
 ```TypeScript
 // • • • • •	
-    try {
-        FreeGlobalErrorStorage( );
-        HideTheKaryHorse( );
-        UpdateGlobalInputVariables( );
-        UpdateCommentChars( );
-    } catch ( err ) {
-        return 1;
-    }
+try {
+    FreeGlobalErrorStorage( );
+    HideTheKaryHorse( );
+    UpdateGlobalInputVariables( );
+    UpdateCommentChars( );
+} catch ( err ) {
+    return 1;
+}
 			
 // • • • • •
 var commentString = GenerateComment( );
