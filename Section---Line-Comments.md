@@ -34,7 +34,7 @@ You can comment this code like this:
 // ──────────────────────────────────────────────────────────────────────
 ```
 
-In a large file ([like this](https://github.com/karyfoundation/comment/blob/master/Core/UI.ts)), this system makes the code much more clear and readable
+In a large file [ [like this](https://github.com/karyfoundation/comment/blob/master/Core/UI.ts) ], this system makes the code much more clear and readable
 
 
 
