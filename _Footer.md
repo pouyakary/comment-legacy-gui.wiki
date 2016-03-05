@@ -1,0 +1,1 @@
+Copyright 2016 by Kary Foundation, Inc.
