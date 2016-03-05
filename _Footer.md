@@ -1,1 +1,1 @@
-Copyright 2016 by Kary Foundation, Inc.
+Copyright 2016 by [Kary Foundation, Inc.](https://www.karyfoundation.org/)
