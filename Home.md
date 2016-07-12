@@ -9,7 +9,7 @@ As the comments within the system are not easy to write by hand. You'll be needi
 
 - [Comment IV](https://github.com/karyfoundation/comment) &mdash; Comment IV is a stand-alone GUI Editor for generating KFCS comments. It supports all the KFCS styles and brings many power-user shortkeys that makes generating comments really fast. It’s a cross platform system and has a wast library of languages as well as support for custom languages.
 
-And there is this one that is deprecated but you may still download is use:
+And there is this one that is deprecated but you may still download and use:
 
 - [Comment 3](https://github.com/karyfoundation/comment-3) for macOS &mdash; Written with swift, it’s the software designed for KFCS before we rewrote it as Comment IV. However it’s a GUI editor that has less support for KFCS comments and no keybindings but is fast and very lightweight. In a very rare case you may find it useful… 
 
