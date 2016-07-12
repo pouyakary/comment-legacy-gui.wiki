@@ -4,7 +4,7 @@ The **KFCS** is designed with a hierarchy of comments to indicate an object-orie
 
 
 ### Generator
-As the comments within the system are not easy to write by hand. You'll be needing a KFCS comment generator. For now two good official generators exists that we continue to envelope and suggest you to use them:
+As the comments within the system are not easy to write by hand. You'll be needing a KFCS comment generator. For now two good official generators exists that we continue to develop and suggest you to use them:
 - [Comment 5](https://marketplace.visualstudio.com/items?itemName=karyfoundation.comment) for [Visual Studio Code](http://code.visualstudio.com/) &mdash; This brings the comment as an extension to VS Code. By that you can turn lines into comment pretty fast. The extension has a intelligence content-awareness that automatically detects the indentation and KFCS relative scope and generates the right start or ending comment.  If you use VS Code this is the best experience you can have with KFCS.
 
 - [Comment IV](https://github.com/karyfoundation/comment) &mdash; Comment IV is a stand-alone GUI Editor for generating KFCS comments. It supports all the KFCS styles and brings many power-user shortkeys that makes generating comments really fast. It’s a cross platform system and has a wast library of languages as well as support for custom languages.
